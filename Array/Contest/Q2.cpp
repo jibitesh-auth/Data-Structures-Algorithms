@@ -86,14 +86,16 @@ class Solution{
             while(i<n){
                 if(i==0 || nums1[i] != nums1[i-1]){
                     result.push_back(nums1[i]);
-                    i++;
+                    
                 }
+                i++;
             }
             while(j<m){
                 if(j==0 || nums2[j] != nums2[j-1]){
                     result.push_back(nums2[j]);
-                    j++;
+                   
                 }
+                 j++;
             }
 
             sort(result.begin(),result.end());
